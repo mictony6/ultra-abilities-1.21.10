@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "ultra-abilities",
+	"version": "${version}",
+	"name": "Ultra Abilities",
+	"description": "This a mod that add several QOL abilities that complements the vanilla Minecraft experience.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/ultra-abilities/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mictony6.ultraabilities.UltraAbilities"
+		],
+		"fabric-datagen": [
+			"com.mictony6.ultraabilities.UltraAbilitiesDataGenerator"
+		],
+        "client": ["com.mictony6.ultraabilities.UltraAbilitiesClient"
+        ]
+	},
+	"mixins": [
+		"ultra-abilities.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
